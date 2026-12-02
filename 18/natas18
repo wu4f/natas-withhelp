@@ -44,4 +44,4 @@ function my_session_start() { /* {{{ */
 }
 
 So, do a brute force attack on the PHPSESSID from 1 to 640 and scan the results to get the password.
-Password is 4IwIrekcuZlA9OsjOkoUtwU6lhokCPYs
+Password is qvwtMqAcVSBlf7HE3sw9pljhqqPF9MMT
