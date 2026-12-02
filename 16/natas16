@@ -7,7 +7,7 @@ to return the entire dictionary.  So, the script does a binary search on the cha
 order to find the password.  Note, that you can use "^$(cut -c <col> /etc/natas_webpass/natas17)" to 
 quickly identify characters in particular positions.
 
-Password is 8Ps3H0GWbn5rd9S7GmAdgQNdkhPkq9cw
+Password is KLdAM3VZux8o6TbkbhuaG5KtYjI77tfx
 
 See natas16.py for code.  Note that it requires requests, lxml packages to be installed within your
 python installation (Use PIP to install).
