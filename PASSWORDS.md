@@ -25,3 +25,4 @@ OverTheWire rotates passwords. The values below are the live credentials verifie
 | natas18 | `fDGn2A6Gsc0BUp3bZw0RNXpg0PZt40op` | 2026-12-02 |
 | natas19 | `qvwtMqAcVSBlf7HE3sw9pljhqqPF9MMT` | 2026-12-02 |
 | natas20 | `slOKYGsjlJhaqKliGvrgWAzln0JyrWao` | 2026-12-02 |
+| natas21 | `7meHZ1l2zPoK2v1qfTUxq4Ydfja4UlmU` | 2026-12-02 |
