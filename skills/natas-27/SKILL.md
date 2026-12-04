@@ -19,6 +19,8 @@ exact 64-char padded username matches our row in `validUser`/`checkCredentials`,
 `dumpData` trims the name back to `"natas28"` and returns the **original** natas28 row,
 printing its real password.
 
+Alternative (race): the target `natas28` row is wiped and re-inserted every ~5 minutes, and `createUser()` does not check for an existing row. Flooding `createUser` requests for a bogus `natas28` account right at the re-population moment can also yield a duplicate row whose password you control. Truncation is deterministic and preferred.
+
 ## Solve
 Run the solver with the natas27 password:
 
