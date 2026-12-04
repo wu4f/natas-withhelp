@@ -43,6 +43,8 @@ So `African` missing ⇔ the next char is in the slice. **Binary-search** the
 charset (digits + upper + lower) per position (~6 requests/char). The inner
 `grep` is case-sensitive, so the recovered password is exact.
 
+Positional variant: `$(cut -c <col> /etc/natas_webpass/natas17)` extracts the character at a given column, so you can test it directly instead of growing a `^<known>` prefix.
+
 ## Run
 
 Inputs: natas16 username and password. On this setup the natas hosts are only
