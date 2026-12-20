@@ -19,6 +19,7 @@ Project-level discovery paths:
 | Cursor | `.agents/skills/` (also `.cursor/skills/`) |
 | GitHub Copilot / VS Code | `.agents/skills/` (also `.github/skills/`) |
 | Gemini CLI | `.agents/skills/` (also `.gemini/skills/`) |
+| Google Antigravity | `.agents/skills/` (local and remote sessions) |
 | Claude Code | `.claude/skills/` |
 
 The canonical copies live in `.agents/skills/`. Claude Code discovers project skills from `.claude/skills/`. Copy the skill directories into `.claude/skills/` or `~/.claude/skills/` when using that harness. A single canonical tree keeps Windows clones free of Git symlink issues.
